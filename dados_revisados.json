@@ -24,7 +24,7 @@
       "seller": "Moderna Mobília",
       "url": "https://www.modernamobilia.com.br/produtos/guarda-roupa-casal-toronto-mdf-8-portas-4-gavetas-moderna-mobilia?referenceId=1727123148301335",
       "row": 7,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "M2",
@@ -50,7 +50,7 @@
       "seller": "Moderna Mobília",
       "url": "https://www.modernamobilia.com.br/produtos/mesa-de-jantar-carolina-180cm-tampo-mdf-canto-copo-moderna-mobilia?referenceId=1754419733861102",
       "row": 8,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "M3",
@@ -76,7 +76,7 @@
       "seller": "Moderna Mobília",
       "url": "https://www.modernamobilia.com.br/produtos/closet-light-convencional-moderna-01110223?referenceId=sku_89ad2ac676510a50783230201112623",
       "row": 9,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "M4",
@@ -102,7 +102,7 @@
       "seller": "Moderna Mobília",
       "url": "https://www.modernamobilia.com.br/produtos/mesa-alvorada-180-tp-mdf-vidro-canto-reto-6-cadeiras-rufato?referenceId=1727124093642456",
       "row": 10,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "M5",
@@ -128,7 +128,7 @@
       "seller": "Moderna Mobília",
       "url": "https://www.modernamobilia.com.br/produtos/guarda-roupa-casal-coliseu-100-mdf-6-portas-e-6-gavetas-moderna-mobilia1738852896?referenceId=1738693356870187",
       "row": 11,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "T1",
@@ -147,14 +147,14 @@
       "doors": 6,
       "drawers": 4,
       "chairs": 0,
-      "price": 2334.21,
+      "price": 2509.9,
       "card": "2.509,90; 12x 209,15",
       "variant": "Amêndoa Clean; 59944.52.640",
       "note": "100% MDF, 6 portas e 4 gavetas. Medidas A × L × P: 230 × 230 × 47 cm; peso: 161 kg. Em relação ao Toronto: +15 cm de altura, +10 cm de largura, +0,5 cm de profundidade e +23,83 kg; 6 portas contra 8. Medidas e peso informados pelo usuário em 10/11/2026, com base em outro anúncio da Easy House.",
       "seller": "Easy House",
       "url": "https://www.lojaeasyhouse.com.br/guarda-roupa-casal-6-portas-100--mdf-alonzo-amendoa-clean-1/p",
       "row": 12,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "T2",
@@ -180,7 +180,7 @@
       "seller": "MadeiraMadeira",
       "url": "https://www.madeiramadeira.com.br/guarda-roupa-casal-100-mdf-8-portas-4-gavetas-jatoba-plus-yescasa-cinamomo-off-394256624.html?seller=1",
       "row": 13,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "T3",
@@ -206,7 +206,7 @@
       "seller": "Bom Pastor",
       "url": "https://www.lojabompastor.com.br/guarda-roupa-casal-100--mdf-torino-c--espelho-bom-pastor/p",
       "row": 14,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "T4",
@@ -232,7 +232,7 @@
       "seller": "Madesa",
       "url": "https://www.madesa.com/products/guarda-roupa-casal-100-mdf-madesa-royale-3-portas-de-correr-branco-rustic?order=OrderByScoreDESC",
       "row": 15,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "C1",
@@ -251,14 +251,14 @@
       "doors": 0,
       "drawers": 0,
       "chairs": 0,
-      "price": 739.98,
+      "price": 719.98,
       "card": "875,00; 10x 87,50",
       "variant": "Naturalle; 464706750",
       "note": "Mesa avulsa sem vidro, canto copo e mesmas medidas da Carolina: 80 × 180 × 90 cm. Peso 45,75 kg. O título anuncia 100% MDF e a descrição menciona MDF, mas a ficha informa tampo MDF e base MDP; divergência de material preservada como ressalva. Eixos normalizados da ficha 80 × 90 × 180. Coleta de preço, frete e prazo em 10/11/2026; substitui o Dublin com vidro antes selecionado.",
       "seller": "MadeiraMadeira",
       "url": "https://www.madeiramadeira.com.br/mesa-para-sala-de-jantar-180-cm-100-mdf-canto-copo-dublin-marrom-464706750.html?index=search-web&seller=1",
       "row": 16,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "C2",
@@ -284,7 +284,7 @@
       "seller": "Bom Pastor",
       "url": "https://www.lojabompastor.com.br/mesa-nina-180x90-mdf-vidro-bom-pastor/p",
       "row": 17,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "C3",
@@ -303,14 +303,14 @@
       "doors": 0,
       "drawers": 0,
       "chairs": 0,
-      "price": 647.5,
+      "price": 639.98,
       "card": "10x 87,50",
       "variant": "Cinamomo; 892609",
       "note": "Alternativa sem vidro. Base maciça diferente do MDF da Carolina. Campo genérico diz Vidro/MDF, mas variante, título e descrição confirmam sem vidro.",
       "seller": "MadeiraMadeira",
       "url": "https://www.madeiramadeira.com.br/mesa-candian-180-x-0-90-sem-vidro-tampo-amadeirado-marrom-cinamomo-892609.html?seller=1",
       "row": 18,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "L1",
@@ -329,14 +329,14 @@
       "doors": 0,
       "drawers": 4,
       "chairs": 0,
-      "price": 1599.99,
+      "price": 1600,
       "card": "12x 166,67",
       "variant": "Branco; 977104",
       "note": "Aberto em MDF. +27 cm altura, +26 cm largura, +13 cm profundidade e 4 gavetas a mais. 3 cabideiros/9 prateleiras. Não usar como equivalência direta do Light.",
       "seller": "MadeiraMadeira",
       "url": "https://www.madeiramadeira.com.br/closet-casal-100-mdf-208cm-4-gavetas-moutier-branco-977104.html",
       "row": 19,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "A1",
@@ -362,7 +362,7 @@
       "seller": "WEBCONTINENTAL MARKETPLACE",
       "url": "https://www.madeiramadeira.com.br/mesa-alvorada-180-tp-mdf-vidro-canto-reto-6-cadeiras-rufato-turim-off-white-imbuia-serig-off-white-521363954.html?seller=17012",
       "row": 20,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "A2",
@@ -388,7 +388,7 @@
       "seller": "Bom Pastor",
       "url": "https://www.lojabompastor.com.br/sala-de-jantar-180x90-mavie-mdf-vidro-6-cadeiras-bom-pastor/p",
       "row": 21,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "K1",
@@ -407,14 +407,14 @@
       "doors": 6,
       "drawers": 6,
       "chairs": 0,
-      "price": 1799.98,
+      "price": 2099.98,
       "card": "12x 187,50",
       "variant": "Naturalle/Off White; 983283",
       "note": "Mesmas medidas e MDF 15 mm. 6 portas de bater por toque e 6 gavetas telescópicas reforçadas. +2,91 kg. Nomes comerciais diferentes; identidade de SKU não afirmada.",
       "seller": "MadeiraMadeira",
       "url": "https://www.madeiramadeira.com.br/guarda-roupa-casal-100-mdf-6-portas-e-6-gavetas-vision-marrom-marromle-off-white-983283.html?index=prod-poc-madeira&seller=1",
       "row": 22,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "K2",
@@ -440,7 +440,7 @@
       "seller": "Bom Pastor",
       "url": "https://www.lojabompastor.com.br/guarda-roupa-casal-monza-6-portas-6-gavetas-bom-pastor/p",
       "row": 23,
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "A3",
@@ -465,7 +465,7 @@
       "note": "Incluído provisoriamente por indicação do usuário, com ressalvas. Mesa 78x170x90 cm: 2 cm mais baixa e 10 cm menor que Alvorada (80x180x90). Mesa e cadeiras MDF/MDP; Alvorada declara 100% MDF. Tampo MDF 25 mm; cantos arredondados versus retos. Apogeu: assento D20 e encosto D18; Alvorada: D23 e D16/D18. Cadeiras Apogeu 96x41x59 cm, Suede Animale Bege. Título indica vidro serigrafado; descrição trata vidro temperado 4 mm como opção. Peso não informado. Nenhum método de envio nos oito CEPs.",
       "seller": "Easy House",
       "url": "https://www.lojaeasyhouse.com.br/mesa-1-70-apogeu-2023-c-vdo-serig--c-06-cad-apogeu-tecido-suede-animale-bege-amendoa-cle-off-wh-amendoa-cle-1/p",
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "L2",
@@ -490,7 +490,7 @@
       "seller": "Madesa",
       "url": "https://www.madesa.com/products/guarda-roupa-closet-4-gavetas-180-cm-branco-venus-madesa",
       "note": "Indicado pelo usuário. Mais próximo dimensionalmente que o Vênus 121 cm: +9 cm de altura, -2 cm de largura e -2 cm de profundidade frente ao Light. MDP contra MDF; 4 gavetas contra nenhuma e 2 cabideiros contra 6. Peso não informado no anúncio consultado. Coleta em 10/11/2026; Pix sem cupom adicional. Frete normal grátis em SP, Campinas, RJ, Nova Iguaçu e Uberlândia; R$ 149,99 em Salvador. Site rejeitou os CEPs de BH e Feira.",
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "C4",
@@ -515,7 +515,7 @@
       "seller": "Madesa",
       "url": "https://www.madesa.com/products/mesa-para-escritorio-5388-diretor-presidente-180cm-rustic-crema-madesa",
       "note": "Indicação do usuário. Mesa sem vidro, conforme correção do usuário em 10/11/2026. Mesmos 180 × 90 cm da Carolina; 2 cm mais baixa. Anunciada para escritório, com base trapézio; MDP contra MDF da Carolina. Peso não informado. Preço e fretes coletados em 10/11/2026; uma unidade, Pix/à vista sem cupom adicional.",
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "L3",
@@ -540,7 +540,7 @@
       "seller": "Webcontinental Marketplace",
       "url": "https://www.madeiramadeira.com.br/guarda-roupa-closet-4-gavetas-180-cm-venus-madesa-branco-638530937.html?index=search-web&seller=17012",
       "note": "Destino do link confirmado pelo usuário: Vênus 180, e não Ana. Vendido pela Webcontinental Marketplace, não pela Moderna. Mesmo produto do anúncio direto Madesa. Frente ao Light: +9 cm de altura, -2 cm de largura, -2 cm de profundidade; MDP contra MDF e 4 gavetas extras. Peso não informado. Coleta em 10/11/2026; uma unidade, Pix/à vista sem cupom adicional.",
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     },
     {
       "id": "K3",
@@ -590,30 +590,30 @@
       "seller": "Madesa",
       "url": "https://www.madesa.com/products/guarda-roupa-modulado-280-cm-7-portas-4-gavetas-rustic-crema-neo-madesa-01",
       "note": "Similar parcial ao Coliseu: -17 cm de altura, +7 cm de largura e mesma profundidade. MDP contra MDF, 7 portas contra 6 e 4 gavetas contra 6; configuração modular de 4 módulos. Peso não informado; 188 kg é carga suportada, não peso do móvel. Mantido na análise individual, fora da disputa principal por diferenças de material e configuração. Coleta em 10/11/2026; uma unidade, Pix/à vista sem cupom adicional.",
-      "priceCollectedAt": "2026-12-04"
+      "priceCollectedAt": "2026-12-05"
     }
   ],
   "ship": {
     "M1": {
       "freights": [
-        56.78,
+        91.68,
         139.14,
         12.97,
         12.97,
         122.74,
         201.55,
         204.81,
-        186.13
+        184.62
       ],
       "dates": [
-        "2026-12-17",
+        "2026-12-28",
         "2026-12-18",
         "2026-12-17",
         "2026-12-23",
         "2026-12-17",
         "2026-12-21",
         "2026-12-28",
-        "2027-01-08"
+        "2027-01-05"
       ],
       "du": [
         null,
@@ -636,14 +636,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -657,49 +657,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -725,7 +725,7 @@
         45.46,
         81.83,
         125.5,
-        83.09
+        100.94
       ],
       "dates": [
         "2026-12-28",
@@ -735,7 +735,7 @@
         "2026-12-17",
         "2026-12-21",
         "2026-12-28",
-        "2027-01-08"
+        "2027-01-05"
       ],
       "du": [
         null,
@@ -758,14 +758,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -779,49 +779,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -847,7 +847,7 @@
         130.31,
         203.05,
         128.72,
-        86.85
+        104.16
       ],
       "dates": [
         "2026-12-28",
@@ -857,7 +857,7 @@
         "2026-12-17",
         "2026-12-21",
         "2026-12-28",
-        "2027-01-08"
+        "2027-01-05"
       ],
       "du": [
         null,
@@ -880,14 +880,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -901,49 +901,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -962,24 +962,24 @@
     },
     "M4": {
       "freights": [
-        2.42,
+        29.42,
         44.33,
         0,
         0,
         27.31,
         92.99,
         133.34,
-        116.97
+        117.34
       ],
       "dates": [
-        "2026-12-31",
-        "2027-01-01",
-        "2026-12-31",
-        "2027-01-07",
-        "2026-12-31",
-        "2027-01-04",
-        "2027-01-11",
-        "2027-01-22"
+        "2026-12-28",
+        "2026-12-18",
+        "2026-12-17",
+        "2026-12-23",
+        "2026-12-17",
+        "2026-12-21",
+        "2026-12-28",
+        "2027-01-05"
       ],
       "du": [
         null,
@@ -1002,14 +1002,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -1023,49 +1023,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -1084,24 +1084,24 @@
     },
     "M5": {
       "freights": [
-        0,
+        68.45,
         69.22,
         0,
         0,
         3.06,
         75.81,
         307.11,
-        245.63
+        217.98
       ],
       "dates": [
-        "2026-12-17",
+        "2026-12-28",
         "2026-12-18",
         "2026-12-10",
         "2026-12-10",
         "2026-12-17",
         "2026-12-21",
         "2026-12-28",
-        "2027-01-08"
+        "2027-01-05"
       ],
       "du": [
         null,
@@ -1124,14 +1124,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -1145,49 +1145,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -1246,14 +1246,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "unavailable",
@@ -1267,49 +1267,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
@@ -1343,7 +1343,7 @@
         "2027-02-26",
         "2027-02-26",
         "2027-03-03",
-        "2027-05-04",
+        "2027-04-22",
         "2027-03-12",
         "2027-04-07"
       ],
@@ -1353,7 +1353,7 @@
         52,
         52,
         55,
-        97,
+        89,
         62,
         79
       ],
@@ -1363,19 +1363,19 @@
         "2027-02-23",
         "2027-02-23",
         "2027-02-26",
-        "2027-04-29",
+        "2027-04-16",
         "2027-03-09",
         "2027-04-02"
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -1389,49 +1389,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -1490,14 +1490,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -1511,49 +1511,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -1582,44 +1582,44 @@
         0
       ],
       "dates": [
-        "2026-12-23",
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-08",
+        "2027-01-11",
+        "2027-01-14",
+        "2027-01-15",
         "2026-12-30",
-        "2026-12-29",
-        "2026-12-30",
-        "2027-01-05",
-        "2027-01-07",
-        "2026-12-28",
-        "2026-12-31"
+        "2027-01-04"
       ],
       "du": [
-        11,
-        14,
-        14,
-        15,
-        17,
+        16,
         20,
-        12,
+        20,
+        21,
+        23,
+        25,
+        13,
         16
       ],
       "start": [
-        "2026-12-17",
+        "2026-12-28",
+        "2027-01-05",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-08",
+        "2027-01-11",
         "2026-12-23",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-29",
-        "2026-12-31",
-        "2026-12-21",
-        "2026-12-24"
+        "2026-12-28"
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -1633,49 +1633,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -1704,44 +1704,44 @@
         537.42
       ],
       "start": [
+        "2027-01-07",
+        "2027-01-04",
         "2026-12-30",
-        "2026-12-23",
-        "2026-12-22",
-        "2026-12-22",
-        "2026-12-29",
-        "2027-02-04",
-        "2027-01-05",
-        "2027-01-29"
+        "2026-12-30",
+        "2027-01-06",
+        "2027-02-15",
+        "2027-01-11",
+        "2027-02-04"
       ],
       "dates": [
+        "2027-01-12",
+        "2027-01-07",
         "2027-01-06",
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-29",
-        "2027-01-05",
-        "2027-02-12",
-        "2027-01-08",
-        "2027-02-03"
+        "2027-01-06",
+        "2027-01-11",
+        "2027-02-18",
+        "2027-01-14",
+        "2027-02-12"
       ],
       "du": [
+        23,
+        20,
         19,
-        16,
-        15,
-        15,
-        18,
-        42,
-        21,
-        38
+        19,
+        22,
+        46,
+        25,
+        42
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -1755,49 +1755,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -1856,14 +1856,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -1877,49 +1877,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -1978,14 +1978,14 @@
         "2027-03-12"
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -1999,49 +1999,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -2070,44 +2070,44 @@
         526.99
       ],
       "dates": [
-        "2027-01-08",
-        "2027-01-05",
-        "2027-01-06",
-        "2027-01-06",
-        "2027-01-22",
-        "2027-02-16",
-        "2027-01-20",
-        "2027-01-26"
+        "2027-01-04",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-29",
+        "2027-01-18",
+        "2027-02-05",
+        "2027-01-14",
+        "2027-01-19"
       ],
       "du": [
-        21,
-        18,
-        19,
-        19,
-        31,
-        44,
-        29,
-        32
+        17,
+        14,
+        15,
+        15,
+        27,
+        40,
+        25,
+        28
       ],
       "start": [
-        "2027-01-05",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-30",
-        "2027-01-19",
-        "2027-02-11",
-        "2027-01-15",
-        "2027-01-20"
+        "2026-12-28",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-22",
+        "2027-01-13",
+        "2027-02-02",
+        "2027-01-11",
+        "2027-01-14"
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -2121,49 +2121,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -2182,54 +2182,54 @@
     },
     "A1": {
       "freights": [
-        222.71,
-        263.25,
-        214.19,
-        214.19,
-        241.5,
-        307.19,
-        360.41,
-        339.82
+        297.23,
+        312.85,
+        220.06,
+        220.06,
+        291.1,
+        356.79,
+        410.01,
+        388.22
       ],
       "dates": [
-        "2027-01-08",
+        "2027-01-18",
         "2026-12-30",
-        "2027-01-06",
+        "2027-01-08",
         "2027-01-20",
         "2027-01-13",
         "2027-01-04",
-        "2027-01-05",
-        "2027-01-18"
+        "2027-01-13",
+        "2027-01-13"
       ],
       "du": [
-        21,
+        27,
         16,
-        19,
+        21,
         29,
         24,
         17,
-        18,
-        27
+        24,
+        24
       ],
       "start": [
-        "2027-01-08",
+        "2027-01-18",
         "2026-12-30",
-        "2027-01-06",
+        "2027-01-08",
         "2027-01-20",
         "2027-01-13",
         "2027-01-04",
-        "2027-01-05",
-        "2027-01-18"
+        "2027-01-13",
+        "2027-01-13"
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -2243,49 +2243,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -2344,14 +2344,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -2365,49 +2365,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -2436,44 +2436,44 @@
         955.74
       ],
       "dates": [
+        "2027-01-12",
+        "2027-01-07",
         "2027-01-06",
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-29",
-        "2027-01-05",
-        "2027-02-12",
-        "2027-01-08",
-        "2027-02-03"
+        "2027-01-06",
+        "2027-01-11",
+        "2027-02-18",
+        "2027-01-14",
+        "2027-02-12"
       ],
       "du": [
+        23,
+        20,
         19,
-        16,
-        15,
-        15,
-        18,
-        42,
-        21,
-        38
+        19,
+        22,
+        46,
+        25,
+        42
       ],
       "start": [
+        "2027-01-07",
+        "2027-01-04",
         "2026-12-30",
-        "2026-12-23",
-        "2026-12-22",
-        "2026-12-22",
-        "2026-12-29",
-        "2027-02-04",
-        "2027-01-05",
-        "2027-01-29"
+        "2026-12-30",
+        "2027-01-06",
+        "2027-02-15",
+        "2027-01-11",
+        "2027-02-04"
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -2487,49 +2487,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -2588,14 +2588,14 @@
         null
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -2609,49 +2609,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -2711,14 +2711,14 @@
       ],
       "unavailableReason": "Sem método de envio",
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "unavailable",
@@ -2732,49 +2732,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "unavailable",
           "error": null,
           "reason": null
@@ -2803,44 +2803,44 @@
         0
       ],
       "start": [
-        "2026-12-17",
-        "2026-12-23",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-29",
+        "2026-12-18",
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-28",
         "2026-12-31",
-        "2027-01-06",
-        "2027-01-11"
+        "2027-01-04",
+        "2027-01-08",
+        "2027-01-12"
       ],
       "dates": [
-        "2026-12-23",
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-30",
-        "2027-01-05",
+        "2026-12-24",
+        "2027-01-04",
+        "2026-12-31",
+        "2027-01-04",
         "2027-01-07",
-        "2027-01-12",
-        "2027-01-15"
+        "2027-01-08",
+        "2027-01-14",
+        "2027-01-18"
       ],
       "du": [
         11,
-        14,
-        14,
         15,
-        17,
+        15,
+        16,
+        18,
         20,
-        22,
+        23,
         26
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -2854,49 +2854,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -2925,44 +2925,44 @@
         0
       ],
       "start": [
-        "2026-12-10",
-        "2026-12-18",
-        "2026-12-17",
-        "2026-12-17",
+        "2026-12-11",
+        "2026-12-22",
         "2026-12-21",
-        "2026-12-30",
         "2026-12-21",
-        "2026-12-24"
+        "2026-12-23",
+        "2026-12-31",
+        "2026-12-23",
+        "2026-12-28"
       ],
       "dates": [
-        "2026-12-16",
-        "2026-12-24",
-        "2026-12-23",
-        "2026-12-23",
+        "2026-12-17",
+        "2026-12-29",
         "2026-12-28",
-        "2027-01-06",
         "2026-12-28",
-        "2026-12-31"
+        "2026-12-30",
+        "2027-01-07",
+        "2026-12-30",
+        "2027-01-04"
       ],
       "du": [
         6,
-        11,
-        11,
-        11,
         12,
+        12,
+        12,
+        13,
         19,
-        12,
+        13,
         16
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -2976,49 +2976,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -3047,44 +3047,44 @@
         321.49
       ],
       "start": [
-        "2027-01-14",
-        "2027-01-12",
-        "2027-01-14",
-        "2027-01-26",
-        "2027-01-29",
+        "2027-01-13",
+        "2027-01-13",
+        "2027-01-19",
+        "2027-01-27",
+        "2027-02-01",
         "2027-01-20",
-        "2027-01-15",
+        "2027-01-27",
         "2027-01-26"
       ],
       "dates": [
-        "2027-01-14",
-        "2027-01-12",
-        "2027-01-14",
-        "2027-01-26",
-        "2027-01-29",
+        "2027-01-13",
+        "2027-01-13",
+        "2027-01-19",
+        "2027-01-27",
+        "2027-02-01",
         "2027-01-20",
-        "2027-01-15",
+        "2027-01-27",
         "2027-01-26"
       ],
       "du": [
-        25,
-        23,
-        25,
-        32,
-        35,
+        24,
+        24,
+        28,
+        33,
+        36,
         29,
-        26,
+        33,
         32
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -3098,49 +3098,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -3220,49 +3220,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "error",
           "error": "Magalu bloqueou o navegador automático (403)",
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "error",
           "error": "Magalu bloqueou o navegador automático (403)",
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "error",
           "error": "Magalu bloqueou o navegador automático (403)",
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "error",
           "error": "Magalu bloqueou o navegador automático (403)",
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "error",
           "error": "Magalu bloqueou o navegador automático (403)",
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "error",
           "error": "Magalu bloqueou o navegador automático (403)",
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "error",
           "error": "Magalu bloqueou o navegador automático (403)",
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "error",
           "error": "Magalu bloqueou o navegador automático (403)",
           "reason": null
@@ -3291,44 +3291,44 @@
         0
       ],
       "start": [
-        "2026-12-17",
-        "2026-12-23",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-29",
+        "2026-12-18",
+        "2026-12-28",
+        "2026-12-24",
+        "2026-12-28",
         "2026-12-31",
-        "2027-01-06",
-        "2027-01-11"
+        "2027-01-04",
+        "2027-01-08",
+        "2027-01-12"
       ],
       "dates": [
-        "2026-12-23",
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-30",
-        "2027-01-05",
+        "2026-12-24",
+        "2027-01-04",
+        "2026-12-31",
+        "2027-01-04",
         "2027-01-07",
-        "2027-01-12",
-        "2027-01-15"
+        "2027-01-08",
+        "2027-01-14",
+        "2027-01-18"
       ],
       "du": [
         11,
-        14,
-        14,
         15,
-        17,
+        15,
+        16,
+        18,
         20,
-        22,
+        23,
         26
       ],
       "collectedAt": [
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04",
-        "2026-12-04"
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05",
+        "2026-12-05"
       ],
       "status": [
         "ok",
@@ -3342,49 +3342,49 @@
       ],
       "lastAttempt": [
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
         },
         {
-          "at": "2026-12-04T11:11:11.584Z",
+          "at": "2026-12-05T11:05:36.843Z",
           "status": "ok",
           "error": null,
           "reason": null
@@ -3637,8 +3637,8 @@
     ]
   ],
   "automation": {
-    "checkedAt": "2026-12-04T11:11:11.584Z",
-    "date": "2026-12-04",
+    "checkedAt": "2026-12-05T11:05:36.843Z",
+    "date": "2026-12-05",
     "total": 184,
     "ok": 160,
     "unavailable": 16,
